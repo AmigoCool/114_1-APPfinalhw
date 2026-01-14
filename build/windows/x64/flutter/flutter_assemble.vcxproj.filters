@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Offline\nkust\app1\final\build\windows\x64\CMakeFiles\ff651a62b1102861236099ea8d370de6\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Offline\nkust\app1\final\build\windows\x64\CMakeFiles\23d021b72f71958a5f883c27cf8b75cf\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Offline\nkust\app1\final\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Offline\nkust\app1\final\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{97B17024-8E11-3FA9-982B-40EE7C0A3500}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

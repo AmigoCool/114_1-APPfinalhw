@@ -1,0 +1,10 @@
+^D:\OFFLINE\NKUST\APP1\FINAL\BUILD\WINDOWS\X64\CMAKEFILES\DE2E8758C4C0491FBBC4C3C2E5C5FF6D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Offline/nkust/app1/final/windows -BD:/Offline/nkust/app1/final/build/windows/x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Offline/nkust/app1/final/build/windows/x64/appfinal.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
